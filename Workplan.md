@@ -94,7 +94,7 @@ Completar los requisitos funcionales del listado de spam para usuarios anónimos
 
 **Fecha de fin:** 25/04/2021
 
-**Horas: ** 4
+**Horas:** 4
 
 ### Task 009 Completar los requisitos funcionales del listado de spam para usuarios autenticados
 
@@ -106,7 +106,7 @@ Completar los requisitos funcionales del listado de spam para usuarios autentica
 
 **Fecha de fin:** -
 
-**Horas: ** -
+**Horas:** -
 
 ### Task 010 Completar los requisitos funcionales del listado de spam para usuarios administradores
 
@@ -118,7 +118,7 @@ Completar los requisitos funcionales del listado de spam para usuarios administr
 
 **Fecha de fin:** -
 
-**Horas: ** -
+**Horas:** -
 
 ### Task 011 Crear modelo de planes de trabajo
 
@@ -130,4 +130,4 @@ Crear el modelo de plantes de trabajo tal y como se especifica en la descripció
 
 **Fecha de fin:** -
 
-**Horas: ** -
+**Horas:** -
