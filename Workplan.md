@@ -40,26 +40,37 @@ Completar los requisitos funcionales de las tareas para usuarios anónimos segú
 
 Completar los requisitos funcionales de las tareas para usuarios autenticados según se describe en la descripción del proyecto.
 
-###### Autor: Tomás Rodríguez
-###### Fecha de inicio: 25/06/2021
-###### Fecha de fin: 26/06/2021
-###### Horas: 4
+**Autor:** Tomás Rodríguez
 
-### Task 005
+**Fecha de inicio:** 25/06/2021
 
+**Fecha de fin:** 26/06/2021
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Horas:** 4
 
-### Task 006
+### Task 005 Completar los requisitos funcionales de las tareas para usuarios administradores
 
+Completar los requisitos funcionales de las tareas para usuarios administradores según se describe en la descripción del proyecto.
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Autor:** Manuel Outeiriño
+
+**Fecha de inicio:** 23/04/2021
+
+**Fecha de fin:** 25/04/2021
+
+**Horas:** 6,5
+
+### Task 006 Verificar las etiquetas de internacionalización
+
+Verificar que todas las etiquetas se encuentren mapeadas en los ficheros de internazionalización.
+
+**Autores:** Manuel Outeiriño, Borja Vera, Tomás Rodríguez
+
+**Fecha de inicio:** 26/04/2021
+
+**Fecha de fin:** -
+
+**Horas:** 1
 
 ### Task 007
 
