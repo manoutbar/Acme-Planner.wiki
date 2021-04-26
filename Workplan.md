@@ -72,35 +72,62 @@ Verificar que todas las etiquetas se encuentren mapeadas en los ficheros de inte
 
 **Horas:** 1
 
-### Task 007
+### Task 007 Almacenar un listado de palabras como _spam_ en todos los idiomas disponibles
 
+Almacenar el listado de palabras de spam tal y como se especifica en la descripción del proyecto.
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Autor:** Borja Vera
 
-### Task 008
+**Fecha de inicio:** 24/04/2021
 
+**Fecha de fin:** 24/04/2021
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Horas: ** 5
 
-### Task 009
+### Task 008 Completar los requisitos funcionales del listado de spam para usuarios anónimos
 
+Completar los requisitos funcionales del listado de spam para usuarios anónimos tal y como se especifica en la descripción del proyecto.
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Autor:** Borja Vera
 
-### Task 010
+**Fecha de inicio:** 24/04/2021
 
+**Fecha de fin:** 25/04/2021
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Horas: ** 4
 
+### Task 009 Completar los requisitos funcionales del listado de spam para usuarios autenticados
+
+Completar los requisitos funcionales del listado de spam para usuarios autenticados tal y como se especifica en la descripción del proyecto.
+
+**Autor:** Tomás Rodriguez
+
+**Fecha de inicio:** -
+
+**Fecha de fin:** -
+
+**Horas: ** -
+
+### Task 010 Completar los requisitos funcionales del listado de spam para usuarios administradores
+
+Completar los requisitos funcionales del listado de spam para usuarios administradores tal y como se especifica en la descripción del proyecto.
+
+**Autor:** Borja Vera
+
+**Fecha de inicio:** -
+
+**Fecha de fin:** -
+
+**Horas: ** -
+
+### Task 011 Crear modelo de planes de trabajo
+
+Crear el modelo de plantes de trabajo tal y como se especifica en la descripción del proyecto.
+
+**Autor:** Manuel Outeiriño
+
+**Fecha de inicio:** -
+
+**Fecha de fin:** -
+
+**Horas: ** -
