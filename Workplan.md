@@ -82,7 +82,7 @@ Almacenar el listado de palabras de spam tal y como se especifica en la descripc
 
 **Fecha de fin:** 24/04/2021
 
-**Horas: ** 5
+**Horas:** 5
 
 ### Task 008 Completar los requisitos funcionales del listado de spam para usuarios anónimos
 
