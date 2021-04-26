@@ -1,36 +1,49 @@
 ## Acme Planner project workplan
 
-### Task 001 - Completar el modelo de Shouts para cumplir los requisitos de nivel C
+### Task 001 - Completar el modelo de "Shouts" para cumplir los requisitos de nivel C
 
 Verificar la correcta creación del modelo de shouts y las distintas funcionalidades especificadas en la descripción del proyecto.
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Autor:** Tomás Rodríguez
 
-### Task 002
+**Fecha de inicio:** 24/06/2021
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Fecha de fin:** 25/06/2021
 
-### Task 003
+**Horas:** 3
 
+### Task 002 Crear modelo de "Tasks"
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+Crear el modelo de tasks según los requisitos especificados en la descripción del proyecto.
 
-### Task 004
+**Autor:** Manuel Outeiriño
 
+**Fecha de inicio:** 07/04/2021
 
-###### Autor: 
-###### Fecha de inicio: 
-###### Fecha de fin:
-###### Horas:
+**Fecha de fin:** 11/04/2021
+
+**Horas:** 5
+
+### Task 003 Completar los requisitos funcionales de las tareas para usuarios anónimos
+
+Completar los requisitos funcionales de las tareas para usuarios anónimos según se describe en la descripción del proyecto.
+
+**Autor:** Manuel Outeiriño
+
+**Fecha de inicio:** 11/04/2021
+
+**Fecha de fin:** 12/04/2021
+
+**Horas:** 8
+
+### Task 004 Completar los requisitos funcionales de las tareas para usuarios autenticados
+
+Completar los requisitos funcionales de las tareas para usuarios autenticados según se describe en la descripción del proyecto.
+
+###### Autor: Tomás Rodríguez
+###### Fecha de inicio: 25/06/2021
+###### Fecha de fin: 26/06/2021
+###### Horas: 4
 
 ### Task 005
 
@@ -55,6 +68,28 @@ Verificar la correcta creación del modelo de shouts y las distintas funcionalid
 ###### Fecha de inicio: 
 ###### Fecha de fin:
 ###### Horas:
+
 ### Task 008
+
+
+###### Autor: 
+###### Fecha de inicio: 
+###### Fecha de fin:
+###### Horas:
+
 ### Task 009
+
+
+###### Autor: 
+###### Fecha de inicio: 
+###### Fecha de fin:
+###### Horas:
+
 ### Task 010
+
+
+###### Autor: 
+###### Fecha de inicio: 
+###### Fecha de fin:
+###### Horas:
+
