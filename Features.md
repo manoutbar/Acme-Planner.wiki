@@ -8,7 +8,7 @@ Implementar el modelo de shouts
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Tomás Rodriguez | 24/06/2021 | 25/06/2021 |  3   |
 
 ## Feature 2 - modelo de tasks
 
@@ -18,7 +18,7 @@ Implementar el modelo de tasks
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 07/04/2021 | 11/04/2021 |  5   |
 
 ## Feature 3 - modelo de work plans
 
@@ -41,7 +41,7 @@ Implementar el modelo de work plans
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 11/04/2021 | 12/04/2021 |  7  |
 
 ## Feature 5 - implementar requisitos funcionales de nivel C para usuarios autenticados
 
@@ -52,7 +52,7 @@ Implementar el modelo de work plans
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Tomás Rodriguez | 25/06/2021 | 26/06/2021 |  4   |
 
 ## Feature 6 - implementar requisitos funcionales de nivel C para el perfil administrador
 
@@ -65,7 +65,7 @@ Implementar el modelo de work plans
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 23/04/2021 | 25/04/2021 | 6.5    |
 
 ## Feature 7 - Revisar los mensajes de internacionalización
 
@@ -77,7 +77,9 @@ Implementar el modelo de work plans
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 26/04/2021 |  26/04/2021 |  0.5   |
+| Borja Vera | 26/04/2021 |  26/04/2021 |  0.5   |
+| Tomás Rodríguez | 26/04/2021 |  26/04/2021 |  0.5   |
 
 ## Feature 8 - Habilitar parámetro de configuración que permita configurar la detección de spam
 
@@ -89,7 +91,7 @@ Implementar el modelo de work plans
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Borja Vera | |  |         |
 
 ## Feature 9 - implementar requisitos funcionales de nivel B para el perfil anónimo
 
