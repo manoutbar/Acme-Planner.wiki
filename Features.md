@@ -4,7 +4,7 @@
 
 Implementar el modelo de shouts
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/35)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -14,7 +14,7 @@ Implementar el modelo de shouts
 
 Implementar el modelo de tasks
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/36)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -24,7 +24,7 @@ Implementar el modelo de tasks
 
 Implementar el modelo de work plans
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/42)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -37,7 +37,7 @@ Implementar el modelo de work plans
 - Consultar la lista de tasks públicas sin terminar y ordenadas por period o workload
 - Ver los detalles de cualquier task pública no finalizada
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/37)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -61,7 +61,7 @@ Implementar el modelo de work plans
 - Visualizar en el dashboard el periodo de ejecución de tasks promedio, mínimo, máximo y de desviación.
 - Visualizar en el dashboard el workload de tasks promedio, mínimo, máximo y de desviación.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/39)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -73,7 +73,7 @@ Implementar el modelo de work plans
 - Verificar que las fechas y las unidades monetarias también están internacionalizadas.
 
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/40)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -85,7 +85,7 @@ Implementar el modelo de work plans
 - Se deberá configurar la tolerancia mediante una propiedad.
 - Incluir funcionalidad que evalúe un texto e indique si debe ser marcado como spam. Esta funcionalidad deberá de ser lo más reutilizable posible.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/41)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -95,7 +95,7 @@ Implementar el modelo de work plans
 
 - Debe poder dar un grito siempre y cuando no sea considerado como spam
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/42)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -108,7 +108,7 @@ Implementar el modelo de work plans
 - Visualizar el detalle de sus tasks.
 - Borrar sus tasks.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/43)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -118,7 +118,7 @@ Implementar el modelo de work plans
 
 Gestionar la personalización de los parámetros de configuración de spam (listado y tolerancia), lo que incluye visualizarlos y poder editarlos.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/44)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -129,7 +129,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 - Listar los work plans públicos que no hayan finalizado ordenados por execution period o workload.
 - Mostrar el detalle de cualquier work plan público que no haya finalizado.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/46)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -142,7 +142,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 - Visualizar el detalle de sus work plans.
 - Borrar sus work plans.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/47)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
@@ -159,7 +159,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
    - Número total de work plans independientemente de su estado de publicación.
    - Número total de work plans publicados.
 
-[Link to the feature issue](#)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/48)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
