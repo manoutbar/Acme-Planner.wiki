@@ -1,21 +1,26 @@
-Welcome to the Acme-Planner wiki!
+## 1 - Features
 
-Notas:
+### Feature 0 - Sample feature
 
-Manager: 
-- Planifica
-- Crea tareas
-- Supervisa el seguimiento
-- Replanifica
-- Instancia el proyecto
+This is a short description of the feature
 
-Analista:
-- Obtiene los requisitos del enunciado
-- Crea los modelos de dominio
-- Define los *features*
+[Link to the feature](#)
 
-Tester:
-- Prueba la funcionalidad
-- Prueba el rendimiento
-- Realiza las pruebas de aceptación
+|   Author   | Start date | End date | Total hours |
+|---         |---         | ---      | :---:       |
+|  Manager   | 01/01/1970 | 01/01/1970 | 0         |
 
+
+```markdown
+Template:
+### Feature [no] - [name]
+
+[short description]
+
+[Link to the feature](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+```
