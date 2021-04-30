@@ -24,7 +24,7 @@ Implementar el modelo de tasks
 
 Implementar los modelos de work plans y habilitar el rol manager
 
-[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/42)
+[Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/45)
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
