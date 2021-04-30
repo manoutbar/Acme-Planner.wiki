@@ -28,7 +28,7 @@ Implementar los modelos de work plans y habilitar el rol manager
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 30/04/2021 | 01/05/2021 |  2  |
 
 ## Feature 4 - implementar requisitos de nivel C para el perfil anónimo
 
