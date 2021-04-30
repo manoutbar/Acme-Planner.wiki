@@ -20,9 +20,9 @@ Implementar el modelo de tasks
 |---         |---         | ---      | :---:       |
 | Manuel Outeiriño | 07/04/2021 | 11/04/2021 |  5   |
 
-## Feature 3 - modelo de work plans
+## Feature 3 - modelo de work plans y rol manager
 
-Implementar el modelo de work plans
+Implementar los modelos de work plans y habilitar el rol manager
 
 [Link to the feature issue](https://github.com/manoutbar/Acme-Planner/issues/42)
 
