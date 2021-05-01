@@ -135,7 +135,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 01/05/2021 | 02/05/2021 |  6  |
 
 ## Feature 13 - implementar los requisitos funcionales de nivel A para el perfil manager
 
