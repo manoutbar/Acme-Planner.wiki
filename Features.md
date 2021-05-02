@@ -165,7 +165,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Manuel Outeiriño | 02/05/2021 | 02/05/2021 |  2  |
 
 ```markdown
 Template:
