@@ -148,7 +148,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Borja Vera | 02/05/2021 | 02/05/2021 | 5.5       |
 
 ## Feature 14 - implementar los requisitos funcionales de nivel A para el perfil administrador
 
