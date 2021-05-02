@@ -91,7 +91,7 @@ Implementar los modelos de work plans y habilitar el rol manager
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-| Borja Vera | |  |         |
+| Borja Vera | 29/04/2021 | 30/04/2021 |  3.5       |
 
 ## Feature 9 - implementar requisitos funcionales de nivel B para el perfil anónimo
 
@@ -101,7 +101,7 @@ Implementar los modelos de work plans y habilitar el rol manager
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Borja Vera | 30/04/2021 | 02/05/2021 |  3       |
 
 ## Feature 10 - implementar requisitos funcionales de nivel B para el perfil manager
 
