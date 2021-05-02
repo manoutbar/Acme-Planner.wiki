@@ -124,7 +124,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 
 |   Author   | Start date | End date | Total hours |
 |---         |---         | ---      | :---:       |
-|  | |  |         |
+| Borja Vera | 30/04/2021 | 02/05/2021 |   4.5    |
 
 ## Feature 12 - implementar los requisitos funcionales de nivel A para el perfil anónimo
 
