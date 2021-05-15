@@ -167,6 +167,144 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---         |---         | ---      | :---:       |
 | Manuel Outeiriño | 02/05/2021 | 02/05/2021 |  2  |
 
+## Feature 15 - Incluir sugerencia de ejecución de un plan de trabajo a partir de las tareas que lo componen
+
+El sistema deberá sugerir a través de algún medio el periodo de ejecución de un plan de trabajo teniendo en cuenta las tareas que lo componen
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 16 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios anónimos
+
+- Relacionada con la feature #4
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 17 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios autenticados
+
+- Relacionada con la feature #5
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 18 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios administradores
+
+- Relacionada con la feature #6
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 19 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios anónimos
+
+- Relacionada con la feature #9
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 20 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios gestores
+
+- Relacionada con la feature #10
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 21 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios administradores
+
+- Relacionada con la feature #11
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 22 - Implementar clases de testing que cubran los requisitos funcionales de nivel A de usuarios anónimos
+
+- Relacionada con la feature #12
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 23 - Implementar clases de testing que cubran los requisitos funcionales de nivel A de usuarios gestores
+
+- Relacionada con la feature #12
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 24 - Implementar clases de testing que cubran los requisitos funcionales de nivel A de usuarios administradores
+
+- Relacionada con la feature #13
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 25 - Verificar implementación con Sonar Lint y eliminar todos los "bad smells"
+
+- Verificar y completar la implementación con Sonar Lint. 
+- Eliminar todos los bad smells posibles. En caso de no poder eliminar alguno hay que dejar documentado el motivo.
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
 ```markdown
 Template:
 ## Feature [no] - [name]
