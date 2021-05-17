@@ -169,7 +169,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 
 ## Feature 15 - Incluir sugerencia de ejecución de un plan de trabajo a partir de las tareas que lo componen
 
-El sistema deberá sugerir a través de algún medio el periodo de ejecución de un plan de trabajo teniendo en cuenta las tareas que lo componen
+- Como usuario manager, a la hora de crear una plan de trabajo, se debe incluir una acción "sugerir periodo de ejecución" que rellene los campos fecha de inicio y fecha de fin teniendo en cuenta las tareas que lo componen.
 
 [Link to the feature issue](#)
 
@@ -177,8 +177,11 @@ El sistema deberá sugerir a través de algún medio el periodo de ejecución de
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 16 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios anónimos
+## Feature 16 - Implementar clases de testing que cubran los requisitos funcionales de nivel C entre usuarios anónimos y shouts
 
+- Deben testearse las siguientes acciones:
+   - Listar shouts
+   - Crear shout
 - Relacionada con la feature #4
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
@@ -193,6 +196,7 @@ El sistema deberá sugerir a través de algún medio el periodo de ejecución de
 ## Feature 17 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios autenticados
 
 - Relacionada con la feature #5
+
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
 - Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
