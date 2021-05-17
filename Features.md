@@ -170,6 +170,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 ## Feature 15 - Incluir sugerencia de ejecución de un plan de trabajo a partir de las tareas que lo componen
 
 - Como usuario manager, a la hora de crear una plan de trabajo, se debe incluir una acción "sugerir periodo de ejecución" que rellene los campos fecha de inicio y fecha de fin teniendo en cuenta las tareas que lo componen.
+- Las fechas sugeridas deberan ser un segundo anterior a la tarea con la fecha más antigua y un segundo posterior a la tarea con la fecha más reciente.
 
 [Link to the feature issue](#)
 
@@ -177,11 +178,11 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 16 - Implementar clases de testing que cubran los requisitos funcionales de nivel C entre usuarios anónimos y shouts
+## Feature 16 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de shout
 
 - Deben testearse las siguientes acciones:
-   - Listar shouts
-   - Crear shout
+   - Listar shouts ordenados por fecha de creación (moment)
+   - Crear shout (NOTA: deberá testearse que no sea considerado SPAM aunque esta funcionalidad será testeada individualmente en otra feature).
 - Relacionada con la feature #4
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
@@ -193,10 +194,12 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 17 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios autenticados
+## Feature 17 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de task
 
-- Relacionada con la feature #5
-
+- Deben testearse las siguientes acciones:
+   - Listar tareas públicas sin finalizar ordenadas por periodo de ejecución.
+   - Ver el detalle de cualquier tarea pública no finalizada.
+- Relacionada con la feature #4
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
 - Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
@@ -207,8 +210,31 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 18 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios administradores
+## Feature 18 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios autenticados y el modelo de tasks
 
+- Deben testearse las siguientes acciones:
+  - Consultar el listado de tareas públicas finalizadas ordenadas por periodo de ejecución y carga de trabajo.
+  - Acceder al detalle de las tareas públicas finalizadas.
+- Relacionada con la feature #5
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 19 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios administradores y el modelo de task
+
+- Deben testearse las siguientes acciones:
+  - Visualizar el total de tareas públicas/privadas.
+  - Visualizar el total de tareas finalizadas/sin finalizar.
+  - Visualizar el periodo de ejecución medio de las tareas.
+  - Visualizar el periodo de ejecución mínimo de las tareas.
+  - Visualizar el periodo de ejecución máximo de las tareas.
+  - Visualizar la desviación del periodo de ejecución de las tareas.
 - Relacionada con la feature #6
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
@@ -220,9 +246,14 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 19 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios anónimos
+## Feature 20 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios administradores con el modelo de workplan
 
-- Relacionada con la feature #9
+- Deben testearse las siguientes acciones:
+  - Visualizar el periodo de ejecución medio de los planes de trabajo
+  - Visualizar el periodo de ejecución mínimo de los planes de trabajo
+  - Visualizar el periodo de ejecución máximo de los planes de trabajo
+  - Visualizar la desviación del periodo de ejecución de los planes de trabajo
+- Relacionada con la feature #6
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
 - Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
@@ -233,7 +264,8 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 20 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios gestores
+## Feature 21 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios manager y el modelo de task
+
 
 - Relacionada con la feature #10
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
@@ -246,9 +278,14 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 21 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios administradores
+## Feature 22 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios gestores
 
-- Relacionada con la feature #11
+- Deben testearse las siguientes acciones:
+   - Listar sus propias tareas
+   - Crear y modificar una tarea siempre que no sea considerada como spam
+   - Visualizar el detalle de sus propias tareas
+   - Borrar sus propias tareas
+- Relacionada con la feature #10
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
 - Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
@@ -259,8 +296,26 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 22 - Implementar clases de testing que cubran los requisitos funcionales de nivel A de usuarios anónimos
+## Feature 23 - Implementar testing para verificar la funcionalidad de detección de spam.
 
+- Esta funcionalidad no va ligada a ningún perfil ya que se utiliza de forma común para todos los perfiles.
+- Relacionada con la feature #8
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 24 - Implementar clases de testing para verificar la correcta gestión por parte de los usuarios administradores de la personalización de los parámetros de configuración de spam
+
+- Deben testearse las siguientes acciones:
+  - Visualizar los parámetros.
+  - Editar el listado de términos de spam.
+  - Editar la tolerancia de spam.
 - Relacionada con la feature #12
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
@@ -272,8 +327,11 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 23 - Implementar clases de testing que cubran los requisitos funcionales de nivel A de usuarios gestores
+## Feature 25 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de workPlan.
 
+- Deben testearse las siguientes acciones:
+  - Listar los planes de trabajo públicos que no hayan finalizado.
+  - Ver el detalle de un plan de trabajo público que no haya finalizado.
 - Relacionada con la feature #12
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
