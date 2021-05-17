@@ -1,5 +1,5 @@
 Reorganizar features
-
+```
 Feature ->
 	conjunto de requisitos funcionales:
 		anonymous - shout - crear
@@ -18,7 +18,7 @@ Feature ->
 		manager - worplan - actualizar
 		manager - worplan - borrar
 		manager - worplan - propuesta de periodo de ejecución
-
+```
 
 Presupuesto OK
 
