@@ -248,20 +248,6 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 
 ## Feature 20 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios manager y el modelo de task
 
-
-- Relacionada con la feature #10
-- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
-- Se debe incluir al menos un caso positivo y uno negativo
-- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
-
-[Link to the feature issue](#)
-
-|  Author   | Start date | End date | Total hours |
-|---        |---         | ---      | :---:       |
-|           |            |          |             |
-
-## Feature 21 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios gestores
-
 - Deben testearse las siguientes acciones:
    - Listar sus propias tareas
    - Crear y modificar una tarea siempre que no sea considerada como spam
@@ -278,7 +264,13 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 22 - Implementar testing para verificar la funcionalidad de detección de spam.
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 21 - Implementar testing para verificar la funcionalidad de detección de spam.
 
 - Esta funcionalidad no va ligada a ningún perfil ya que se utiliza de forma común para todos los perfiles.
 - Relacionada con la feature #8
@@ -292,7 +284,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 23 - Implementar clases de testing para verificar la correcta gestión por parte de los usuarios administradores de la personalización de los parámetros de configuración de spam
+## Feature 22 - Implementar clases de testing para verificar la correcta gestión por parte de los usuarios administradores de la personalización de los parámetros de configuración de spam
 
 - Deben testearse las siguientes acciones:
   - Visualizar los parámetros.
@@ -309,7 +301,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 24 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de workPlan.
+## Feature 23 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de workPlan.
 
 - Deben testearse las siguientes acciones:
   - Listar los planes de trabajo públicos que no hayan finalizado.
@@ -325,7 +317,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 25 - Implementar clases de testing que cubran los requisitos entre usuarios manager con el modelo de workplan
+## Feature 24 - Implementar clases de testing que cubran los requisitos entre usuarios manager con el modelo de workplan
 
 - Deben testearse las siguientes acciones:
   - Listar sus propios los planes de trabajo
@@ -344,7 +336,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 26 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios administradores y el modelo de workplan
+## Feature 25 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios administradores y el modelo de workplan
 
 - Deben testearse las siguientes acciones:
   - Visualizar el número de planes de trabajo públicos/privados
@@ -370,7 +362,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 27 - Verificar implementación con Sonar Lint y eliminar todos los "bad smells"
+## Feature 26 - Verificar implementación con Sonar Lint y eliminar todos los "bad smells"
 
 - Verificar y completar la implementación con Sonar Lint. 
 - Eliminar todos los bad smells posibles. En caso de no poder eliminar alguno hay que dejar documentado el motivo.
