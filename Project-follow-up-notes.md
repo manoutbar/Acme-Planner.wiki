@@ -22,7 +22,7 @@ Feature ->
 
 Presupuesto OK
 
-
+```
 Lint -> preparar para la próxima
 
 Modelo de datos -> 
@@ -32,8 +32,8 @@ Modelo de datos ->
 	Sugerencia: faltan algunas restricciones, por ejemplo el periodo de ejecución tiene un comienzo y un final, incluir restricciones a nivel de servicio (cuadrado azul)
 
 	NOTA: falta campo published
-
-
+```
+```
 Revisión aplicación
 	- METER 6 SHOUTS EN SAMPLE-DATA
 	- FALTA 1 TAREA EN EL LISTADO PUBLICO DE TAREAS (COMO ANONIMO)
@@ -50,3 +50,4 @@ Revisión aplicación
 	PLAN DE TRABAJO
 	- Descripción: textarea
 	- Incluir tareas al plan de trabajo
+```
