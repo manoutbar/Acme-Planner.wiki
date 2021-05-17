@@ -246,25 +246,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 20 - Implementar clases de testing que cubran los requisitos funcionales de nivel C de usuarios administradores con el modelo de workplan
-
-- Deben testearse las siguientes acciones:
-  - Visualizar el periodo de ejecución medio de los planes de trabajo
-  - Visualizar el periodo de ejecución mínimo de los planes de trabajo
-  - Visualizar el periodo de ejecución máximo de los planes de trabajo
-  - Visualizar la desviación del periodo de ejecución de los planes de trabajo
-- Relacionada con la feature #6
-- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
-- Se debe incluir al menos un caso positivo y uno negativo
-- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
-
-[Link to the feature issue](#)
-
-|  Author   | Start date | End date | Total hours |
-|---        |---         | ---      | :---:       |
-|           |            |          |             |
-
-## Feature 21 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios manager y el modelo de task
+## Feature 20 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios manager y el modelo de task
 
 
 - Relacionada con la feature #10
@@ -278,7 +260,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 22 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios gestores
+## Feature 21 - Implementar clases de testing que cubran los requisitos funcionales de nivel B de usuarios gestores
 
 - Deben testearse las siguientes acciones:
    - Listar sus propias tareas
@@ -296,7 +278,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 23 - Implementar testing para verificar la funcionalidad de detección de spam.
+## Feature 22 - Implementar testing para verificar la funcionalidad de detección de spam.
 
 - Esta funcionalidad no va ligada a ningún perfil ya que se utiliza de forma común para todos los perfiles.
 - Relacionada con la feature #8
@@ -310,7 +292,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 24 - Implementar clases de testing para verificar la correcta gestión por parte de los usuarios administradores de la personalización de los parámetros de configuración de spam
+## Feature 23 - Implementar clases de testing para verificar la correcta gestión por parte de los usuarios administradores de la personalización de los parámetros de configuración de spam
 
 - Deben testearse las siguientes acciones:
   - Visualizar los parámetros.
@@ -327,7 +309,7 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 25 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de workPlan.
+## Feature 24 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios anónimos y el modelo de workPlan.
 
 - Deben testearse las siguientes acciones:
   - Listar los planes de trabajo públicos que no hayan finalizado.
@@ -343,8 +325,14 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 24 - Implementar clases de testing que cubran los requisitos funcionales de nivel A de usuarios administradores
+## Feature 25 - Implementar clases de testing que cubran los requisitos entre usuarios manager con el modelo de workplan
 
+- Deben testearse las siguientes acciones:
+  - Listar sus propios los planes de trabajo
+  - Ver el detalle de sus planes de trabajo
+  - Crear sus planes de trabajo
+  - Modificar sus planes de trabajo
+  - Borrar sus planes de trabajo
 - Relacionada con la feature #13
 - Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
 - Se debe incluir al menos un caso positivo y uno negativo
@@ -356,7 +344,33 @@ Gestionar la personalización de los parámetros de configuración de spam (list
 |---        |---         | ---      | :---:       |
 |           |            |          |             |
 
-## Feature 25 - Verificar implementación con Sonar Lint y eliminar todos los "bad smells"
+## Feature 26 - Implementar clases de testing que cubran los requisitos funcionales entre usuarios administradores y el modelo de workplan
+
+- Deben testearse las siguientes acciones:
+  - Visualizar el número de planes de trabajo públicos/privados
+  - Visualizar el número de planes de trabajo finalizados/sin finalizar
+  - Visualizar el periodo de ejecución medio de los planes de trabajo
+  - Visualizar el periodo de ejecución mínimo de los planes de trabajo
+  - Visualizar el periodo de ejecución máximo de los planes de trabajo
+  - Visualizar la desviación del periodo de ejecución de los planes de trabajo
+  - Visualizar la carga de trabajo media de los planes de trabajo
+  - Visualizar la carga de trabajo mínima de los planes de trabajo
+  - Visualizar la carga de trabajo máxima de los planes de trabajo
+  - Visualizar la desviación de la carga de trabajo de los planes de trabajo
+  - Visualizar gráfica con número total de planes de trabajo
+  - Visualizar gráfica con número total de planes de trabajo publicados
+- Relacionada con la feature #14
+- Cada clase debe cubrir al menos un 60% de la funcionalidad implementada en la feature.
+- Se debe incluir al menos un caso positivo y uno negativo
+- Cada método de test debe incluir mediante javadoc una descripción del caso de uso a testear y el resultado esperado (indicando si procede las restricciones de base de datos que vayan a fallar)
+
+[Link to the feature issue](#)
+
+|  Author   | Start date | End date | Total hours |
+|---        |---         | ---      | :---:       |
+|           |            |          |             |
+
+## Feature 27 - Verificar implementación con Sonar Lint y eliminar todos los "bad smells"
 
 - Verificar y completar la implementación con Sonar Lint. 
 - Eliminar todos los bad smells posibles. En caso de no poder eliminar alguno hay que dejar documentado el motivo.
